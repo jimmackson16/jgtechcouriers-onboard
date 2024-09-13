@@ -14,7 +14,7 @@ const Footer = () => {
           />
         </Link>
 
-        <p>2024 CM Transportation Services Limited. All Rights reserved.</p>
+        <p>2024 Taylor Elite Transport Limited. All Rights reserved. Company No: 15904422</p>
       </div>
     </footer>
   )
