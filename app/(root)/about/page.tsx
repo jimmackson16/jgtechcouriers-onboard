@@ -8,12 +8,12 @@ const AboutPage = () => {
       </section>
 
       <div className="wrapper my-8">
-        <h2 className='font-bold'>Taylor Elite Transport Limited</h2>
-        <p>Company No: 15904422</p>
-        <p>The Republic, Import Building</p>
+        <h2 className='font-bold'>RW Technology Corporation Limited</h2>
+        <p>Company No: 15902602</p>
+        <p>125 London Wall</p>
         <p>London</p>
-        <p>E14 2BE</p>
-        <p>r.taylor@taylorelitetranspot.co.uk</p>
+        <p>EC2Y 5AS</p>
+        <p>rward@rwtechsolutions.co.uk</p>
         <p>07944436835</p>
       </div>
 

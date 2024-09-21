@@ -9,12 +9,12 @@ const Footer = () => {
           <Image 
             src="/assets/images/logo.png"
             alt="logo"
-            width={160}
-            height={70}
+            width={120}
+            height={120}
           />
         </Link>
 
-        <p>2024 Taylor Elite Transport Limited. All Rights reserved. Company No: 15904422</p>
+        <p>2024 RW Technology Corporation Limited. All Rights reserved. Company No: 15902602</p>
       </div>
     </footer>
   )

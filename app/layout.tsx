@@ -10,8 +10,8 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title: 'Taylor Elite Transport Onboarding Portal',
-  description: `Taylor Elite Transport/
+  title: 'RW Tech Solutions Onboarding Portal',
+  description: `RW Tech Solutions/
   New employee onboarding portal`,
   icons: {
     icon: '/assets/images/logo.png'
