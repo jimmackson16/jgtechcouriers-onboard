@@ -8,12 +8,12 @@ const AboutPage = () => {
       </section>
 
       <div className="wrapper my-8">
-        <h2 className='font-bold'>RW Technology Corporation Limited</h2>
-        <p>Company No: 15902602</p>
+        <h2 className='font-bold'>JG Tech solutions Limited</h2>
+        <p>Company No: 16049419</p>
         <p>125 London Wall</p>
         <p>London</p>
         <p>EC2Y 5AS</p>
-        <p>rward@rwtechsolutions.co.uk</p>
+        <p>info@jgtechcouriers.com</p>
         <p>07944436835</p>
       </div>
 

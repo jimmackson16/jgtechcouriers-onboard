@@ -10,7 +10,7 @@ export default async function Home() {
       <section className="bg-primary-50 bg-dotted-pattern bg-contain py-5 md:py-10">
         <div className="wrapper grid grid-cols-1 gap-5 md:grid-cols-2 2xl:gap-0 md:items-center">
           <div className="flex flex-col justify-center gap-8">
-            <h1 className="h1-bold">RW Tech Solutions new employee onboarding portal</h1>
+            <h1 className="h1-bold">JG Tech Couriers new employee onboarding portal</h1>
             <p className="p-regular-20 md:p-regular-24">Making your journey into your new role seamless - 
             Streamlining the onboarding process for new employees.</p>
           </div>

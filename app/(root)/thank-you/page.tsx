@@ -10,7 +10,7 @@ const ThankYouPage = () => {
       <div className="wrapper my-8">
         <h2 className='font-bold'>Your details have been submitted</h2>
         <p>We will review and reach out to you to confirm a start date and training</p>
-        <p>You can also reach out to your hiring manager via rward@rwtechsolutions.co.uk with any questions</p>
+        <p>You can also reach out to your hiring manager via info@jgtechcouriers.com with any questions</p>
       </div>
     </>
   )

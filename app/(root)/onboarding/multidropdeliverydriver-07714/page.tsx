@@ -18,13 +18,13 @@ const page = () => {
     <div className="wrapper my-8">
 
     <iframe
-      id="JotFormIFrame-242644806958368"
-      title="RW Tech Solutions onboarding form"
+      id="JotFormIFrame-252306784300350" 
+      title="JG Tech Couriers Onboarding"
     //   @ts-ignore
       onload="window.parent.scrollTo(0,0)"
       allowtransparency="true"
-      allow="geolocation; microphone; camera; fullscreen"
-      src="https://form.jotform.com/242644806958368"
+      allow="geolocation; microphone; camera; fullscreen; payment"
+      src="https://form.jotform.com/252306784300350"
       frameborder="0"
       scrolling="yes"
       className='h-screen w-full'

@@ -14,7 +14,7 @@ const Footer = () => {
           />
         </Link>
 
-        <p>2024 RW Technology Corporation Limited. All Rights reserved. Company No: 15902602</p>
+        <p>2025 JG Tech Solutions Limited. All Rights reserved. Company No: 16049419</p>
       </div>
     </footer>
   )
